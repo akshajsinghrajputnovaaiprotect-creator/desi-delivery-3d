@@ -47,8 +47,8 @@ jobs:
 
       - name: Add Android platform
         run: |
-          if [ ! -d android ]; then npx cap add android; fi
-          npx cap sync android
+          if [ ! -d android ]; then npx --yes cap add android; fi
+          npx --yes cap sync android
           echo "sdk.dir=$ANDROID_HOME" > android/local.properties
 
       - name: Build debug APK
