@@ -1,0 +1,15 @@
+{
+  "appId": "com.desidelivery.game",
+  "appName": "Desi Delivery 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#05070c"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 800,
+      "backgroundColor": "#05070c"
+    }
+  }
+}

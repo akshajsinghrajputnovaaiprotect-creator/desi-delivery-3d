@@ -1,0 +1,21 @@
+{
+  "name": "desi-delivery-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Desi Delivery: 3D City Courier Simulator",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.8"
+  }
+}
